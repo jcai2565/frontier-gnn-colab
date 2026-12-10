@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frontier-gnn"
+version = "1.0.0"
+description = "Frontier selection for object-goal exploration with graph neural networks (CS224W project code)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "torch>=2.0",
+    "torch-geometric>=2.4",
+    "cupy-cuda12x>=12.0",
+    "networkx>=3.0",
+    "opencv-python>=4.8",
+    "numba>=0.58",
+    "rtree>=1.0",
+    "scikit-image",
+    "skan",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+vlm = ["anthropic>=2.0", "pillow"]
+siglip = ["transformers", "pillow"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["nav_graph*", "vlm_frontier*"]
