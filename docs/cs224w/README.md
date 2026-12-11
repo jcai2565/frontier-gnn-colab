@@ -24,6 +24,10 @@ Regenerate the curated figures from the repo root with `python scripts/cs224w/bl
 
 `fig0` and `fig9`–`fig11` come from `scripts/cs224w/record_episodes.py` (episodes; needs the simulator) and `scripts/cs224w/blog_animations.py` (rendering, from the episodes and the Colab bundle; `--featured-only` renders just `fig0`).
 
+## Equations
+
+`figures/equations/` holds every equation in the post as a 300-dpi PNG (white background), rendered with `python scripts/cs224w/render_equations.py` (matplotlib mathtext, no LaTeX needed; add new ones to `EQUATIONS`). eq1 SPL · eq2 message passing · eq3 GCN · eq4 GraphSAGE · eq5–6 GATv2 attention and update · eq7 expert cost · eq8 regret · eq9 soft targets · eq10 loss.
+
 ## Caveats to keep in the text
 
 - **2-D episodes are not reproducible run to run.** The library's GPU graph builder is nondeterministic, and
