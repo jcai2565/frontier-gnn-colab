@@ -37,3 +37,7 @@ machine. The commands we ran, in order, are in `scripts/cs224w/runs2/README.md`.
 
 The simulator is not bit-reproducible (the GPU graph builder is nondeterministic), so the same seed can give a
 different trajectory; we compare averages over independent episodes with bootstrap confidence intervals.
+
+## License
+
+MIT (see `LICENSE`). The Matterport3D scene used in the Habitat runs is not part of this repository and has its own terms of use.
