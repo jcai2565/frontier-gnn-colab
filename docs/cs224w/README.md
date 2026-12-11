@@ -28,6 +28,10 @@ Regenerate the curated figures from the repo root with `python scripts/cs224w/bl
 
 `figures/equations/` holds every equation in the post as a 300-dpi PNG (white background), rendered with `python scripts/cs224w/render_equations.py` (matplotlib mathtext, no LaTeX needed; add new ones to `EQUATIONS`). eq1 SPL · eq2 message passing · eq3 GCN · eq4 GraphSAGE · eq5–6 GATv2 attention and update · eq7 expert cost · eq8 regret · eq9 soft targets · eq10 loss.
 
+## Tables
+
+`figures/tables/` holds the post's tables as 300-dpi PNGs (Medium has no tables), rendered with `python scripts/cs224w/render_tables.py` (add new ones to `TABLES`). tab1 decision sets · tab2 node features · tab3 parameter counts.
+
 ## Caveats to keep in the text
 
 - **2-D episodes are not reproducible run to run.** The library's GPU graph builder is nondeterministic, and
