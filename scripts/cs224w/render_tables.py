@@ -76,7 +76,7 @@ TABLES = {
          ["1", "Self-loops only", "0.608", "68.65%", "0.560"],
          ["1", "Navigation edges", "0.530", "70.14%", "0.568"],
          ["2", "Self-loops only", "0.596", "69.05%", "0.571"],
-         ["2", "Navigation edges", "0.507", "72.24%", "0.584"]],   # 0.584 inferred from the 0.571 mean: confirm
+         ["2", "Navigation edges", "0.507", "72.24%", "0.583"]],   # read off Figure A1 (~0.5825); consistent with the 0.571 mean
         {0, 2, 3, 4},
     ),
     "tabB4_paired_ci": (
